@@ -46,7 +46,7 @@ final ValueNotifier<List<PlanModel>> plansNotifier = ValueNotifier([
     isDone: true,
   ),
   PlanModel(
-    title: 'Водопад Гюзель',
+    title: 'Водопад',
     date: '15.10.2025',
     category: 'Природа',
     description: 'Искупаться в горной реке.',
